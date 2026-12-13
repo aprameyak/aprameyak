@@ -1,4 +1,3 @@
-[![Aprameya's GitHub Stats](https://github-stats-extended.vercel.app/api?username=aprameyak&show_icons=true&theme=tokyonight&include_all_commits=true)](https://github.com/stats-organization/github-stats-extended)
 ```javascript
 const aboutMe = {
     name: {
@@ -26,17 +25,3 @@ const aboutMe = {
     }
 }
 ```
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/aprameyak/aprameyak/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/aprameyak/aprameyak/output/github-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake"
-    src="https://raw.githubusercontent.com/aprameyak/aprameyak/output/github-snake.svg"
-  />
-</picture>
