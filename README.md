@@ -6,6 +6,7 @@ const aboutMe = {
         pronouns: "he/him/his",
     },
     experience: {
+        "Open Source Contributor @ Jupiterp Course Planner, Claude Builder Club"
         "Software Engineering Intern @ Microsoft",
         "Software Engineering Intern @ Lockheed Martin",
         "Technical Lead @ App Dev Club (Mitre)",
